@@ -1,1 +1,1 @@
-Welcome to the wired wiki!
+Welcome to the wiki!
