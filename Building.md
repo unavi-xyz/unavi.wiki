@@ -9,7 +9,7 @@ Building UNAVI requires the following dependencies. These are installed automati
 
 - The [mold](https://github.com/rui314/mold) linker is used by default when targeting Linux
 
-# WASM
+## WASM
 
 Beyond the base UNAVI app, you will need to build the runtime-required WASM assets.
 These can be built by running the `scripts/build-wasm.nu` [Nushell](https://www.nushell.sh/) script, and requires the following dependencies:
