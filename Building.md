@@ -23,7 +23,7 @@ If not using Nix, follow these steps:
 - [lld](https://lld.llvm.org/) for Rust linking
 - [binaryen](https://github.com/WebAssembly/binaryen) for WASM optimizations
 - [wasm-tools](https://github.com/bytecodealliance/wasm-tools) for component conversion
-- [wac](https://github.com/bytecodealliance/wac) for component composition
+- [wac-cli](https://github.com/bytecodealliance/wac) for component composition
 
 # 2. Build
 
