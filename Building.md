@@ -36,5 +36,5 @@ nu scripts/build-wasm.nu
 Then build the app with cargo:
 
 ```nu
-cargo build -p unavi --release
+cargo build -p unavi-client --release
 ```
