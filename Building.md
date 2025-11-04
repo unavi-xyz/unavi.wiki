@@ -1,7 +1,7 @@
 When using the [Nix](https://nixos.org/) flake, dependencies are installed automatically and the app can be built with:
 
 ```nu
-nix build .#unavi
+nix build .#unavi-client
 ```
 
 If not using Nix, follow these steps:
