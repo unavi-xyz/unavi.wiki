@@ -19,7 +19,7 @@ If not using Nix, follow these steps:
 
 ## WASM
 
-- The [wasm32-wasip2](https://doc.rust-lang.org/nightly/rustc/platform-support/wasm32-wasip2.html) rustc target (already installed if using `rust-toolchain.toml`)
+- The [wasm32-wasip2](https://doc.rust-lang.org/nightly/rustc/platform-support/wasm32-wasip2.html) rustc target
 - [lld](https://lld.llvm.org/) for Rust linking
 - [binaryen](https://github.com/WebAssembly/binaryen) for WASM optimizations
 - [wasm-tools](https://github.com/bytecodealliance/wasm-tools) for component conversion
