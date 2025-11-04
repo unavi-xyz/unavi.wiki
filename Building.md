@@ -10,7 +10,7 @@ If not using Nix, follow these steps:
 
 ## UNAVI
 
-- A [Rust](https://www.rust-lang.org/) nightly toolchain, following to the provided `rust-toolchain.toml`
+- A [Rust](https://www.rust-lang.org/) nightly toolchain
 - Any required [Bevy dependencies](https://bevyengine.org/learn/quick-start/getting-started/setup/#installing-os-dependencies)
 
 ### Linux
